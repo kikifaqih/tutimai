@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4b2417">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="SweetChoco">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <meta name="description" content="SweetChoco — Pisang coklat dan minuman segar. Pesan praktis langsung melalui WhatsApp.">
+  <title>SweetChoco — Pisang Coklat & Minuman Segar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span>🍌</span> Manisnya hari ini dimulai dari SweetChoco <span class="announcement-dot">•</span> Pesan mudah, tinggal WhatsApp!</div>
+
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="SweetChoco, ke beranda">
+        <img src="assets/brand-logo.webp" alt="Logo SweetChoco">
+        <span class="brand-wordmark"><strong>Sweet<span>Choco</span></strong><small>PISANG COKLAT & MINUMAN SEGAR</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#produk">Produk</a>
+        <a class="nav-link" href="#tentang">Tentang Kami</a>
+        <a class="nav-link" href="#kontak">Kontak</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button cart-trigger" id="cartOpen" aria-label="Buka keranjang"><span class="cart-icon">🛍️</span><span class="cart-count" id="cartCount">0</span></button>
+        <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Buka menu" aria-expanded="false">☰</button>
+        <a class="button button-small button-primary header-order" href="#produk">Pesan Sekarang <span>↗</span></a>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi seluler">
+      <a href="#home">Home</a><a href="#produk">Produk</a><a href="#tentang">Tentang Kami</a><a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-spark">✦</span> CEMILAN FAVORIT, SUASANA MAKIN MANIS</div>
+          <h1>Gigitan cokelat,<br><span>mood jadi hebat!</span></h1>
+          <p class="hero-description">Nikmati pisang coklat yang lumer di setiap gigitan dan minuman segar teman terbaik di setiap suasana. Dibuat dengan rasa, disajikan dengan bahagia.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#produk">Jelajahi Menu <span class="button-arrow">↗</span></a>
+            <a class="text-link" href="#tentang">Kenali SweetChoco <span>→</span></a>
+          </div>
+          <div class="hero-social-proof"><div class="mini-avatars"><span>🍌</span><span>🍫</span><span>🥤</span></div><div><strong>Teman ngemil setiap hari</strong><small>Enak, praktis, dan ramah di kantong.</small></div></div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+          <div class="hero-image-card"><img src="assets/pisang-coklat.webp" alt="Ilustrasi pisang coklat dan minuman khas SweetChoco"></div>
+          <div class="floating-note note-top"><span>🍫</span><div><strong>Full Cokelat</strong><small>Rasa yang bikin happy</small></div></div>
+          <div class="floating-note note-bottom"><span>🥤</span><div><strong>Fresh Drinks</strong><small>Segar di setiap tegukan</small></div></div>
+          <div class="hero-stamp"><span>MADE WITH</span><strong>♥</strong><span>HAPPINESS</span></div>
+        </div>
+      </div>
+      <div class="wrap hero-bottomline"><span>PAKET HEMAT • CEMILAN • MINUMAN SEGAR</span><span class="bottomline-stars">✦ ✦ ✦</span><span>GOOD MOOD STARTS HERE</span></div>
+    </section>
+
+    <section class="promo-section wrap" aria-label="Promo SweetChoco">
+      <div class="promo-card">
+        <div class="promo-decoration">SC<span>✦</span></div>
+        <div class="promo-copy"><span class="promo-kicker">ADA YANG LEBIH SERU HARI INI!</span><h2>Paket hemat, kenyang & senang.</h2><p>Makan enak + minum segar gak harus bikin kantong bolong! ✨ Sekarang di SweetChoco, kamu bisa nikmatin Paket Hemat Komplit. Pas banget buat makan siang, nugas, atau santai sore bareng teman! Buruan amankan porsimu hari ini karena kuota paket hemat sangat terbatas setiap harinya!</p><a href="#produk" class="promo-link" data-show-category="bundling">Lihat Paket Hemat <span>→</span></a></div>
+        <div class="promo-art"><img src="assets/brand-logo.webp" alt="Maskot SweetChoco"><div class="promo-seal">YUMMY<br><strong>♡</strong><br>DEAL</div></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="produk">
+      <div class="section-heading">
+        <div><span class="eyebrow">PILIHAN BUAT KAMU</span><h2>Menu yang bikin <span>jatuh hati.</span></h2><p>Dari pisang coklat lumer sampai minuman dingin yang menyegarkan.</p></div>
+        <div class="product-tools"><label class="search-box"><span>⌕</span><input type="search" id="productSearch" placeholder="Cari menu favorit..." aria-label="Cari produk"><kbd>⌘ K</kbd></label></div>
+      </div>
+      <div class="catalog-toolbar">
+        <div class="category-tabs" role="group" aria-label="Filter kategori">
+          <button class="category-tab active" data-category="all">Semua Menu <span id="allCount">15</span></button>
+          <button class="category-tab" data-category="pisang">Pisang Coklat 🍌</button>
+          <button class="category-tab" data-category="minuman">Minuman 🥤</button>
+          <button class="category-tab" data-category="bundling">Bundling / Paket Hemat 🎁</button>
+        </div>
+        <span class="catalog-note"><span class="live-dot"></span> Menu dibuat fresh setiap hari</span>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyProducts"><span>🔎</span><h3>Menu belum ditemukan</h3><p>Coba kata kunci lain atau pilih kategori yang berbeda.</p></div>
+    </section>
+
+    <section class="why-section" id="tentang">
+      <div class="wrap why-grid">
+        <div class="why-visual reveal"><div class="why-image-frame"><img src="assets/brand-logo.webp" alt="Maskot dan logo SweetChoco"></div><div class="why-tag"><strong>100%</strong><span>dibuat dengan<br>sepenuh hati</span></div><span class="why-doodle">✳</span></div>
+        <div class="why-copy reveal"><span class="eyebrow">CERITA DI BALIK RASA</span><h2>Kenalan dengan<br><span>SweetChoco.</span></h2><p>SweetChoco hadir untuk menemani hari-harimu dengan camilan pisang coklat dan minuman yang nikmat. Kami percaya, kebahagiaan sederhana bisa dimulai dari satu gigitan lezat dan satu tegukan yang menyegarkan.</p><p>Kami ingin setiap pesanan terasa spesial: rasa yang menyenangkan, pilihan menu yang beragam, dan harga yang tetap bersahabat.</p><div class="about-social-links"><a class="button button-primary" href="https://gofood.link/a/RavH49m?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAb21jcAWaZK1leHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABpz8brtjFYi5Wx8jMa8G27QP-IJwFyVbtZ4AmFDdkJ5ZTbQvYu3-6LtdwOmao_aem_f3aIaXemkX_VivarQ5kfLw" target="_blank" rel="noopener">Kami juga tersedia di Gojek <span>↗</span></a><a class="social-text-link" href="https://www.instagram.com/sweetchooccoo?evlk=YmxhaWs5dDVpNnhy" target="_blank" rel="noopener">Instagram @sweetchooccoo ↗</a></div><div class="value-list"><div><span>01</span><strong>Rasa yang memorable</strong></div><div><span>02</span><strong>Harga ramah di kantong</strong></div><div><span>03</span><strong>Pesan praktis lewat WhatsApp</strong></div></div><a href="#kontak" class="text-link dark-link">Lebih dekat dengan kami <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="section benefits-section wrap">
+      <div class="center-heading"><span class="eyebrow">KENAPA SWEETCHOCO?</span><h2>Kecil-kecil, banyak <span>istimewanya.</span></h2><p>Hal sederhana yang bikin pengalaman ngemil jadi lebih menyenangkan.</p></div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><div class="benefit-icon icon-banana">🍌</div><h3>Bahan pilihan</h3><p>Menu disiapkan dengan perhatian pada rasa dan kualitas.</p></article>
+        <article class="benefit-card"><div class="benefit-icon icon-choco">🍫</div><h3>Rasa yang nikmat</h3><p>Paduan pisang dan cokelat yang pas untuk teman santai.</p></article>
+        <article class="benefit-card"><div class="benefit-icon icon-drink">🧋</div><h3>Minuman menyegarkan</h3><p>Ada pilihan minuman untuk melengkapi camilan favoritmu.</p></article>
+        <article class="benefit-card"><div class="benefit-icon icon-order">💬</div><h3>Pesan tanpa ribet</h3><p>Pilih menu, isi detail, lalu lanjutkan pesanan melalui WhatsApp.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="kontak">
+      <div class="wrap contact-grid">
+        <div class="contact-copy"><span class="eyebrow light-eyebrow">KAMI SIAP MENYAMBUTMU</span><h2>Yuk, bikin harimu<br>lebih <span>manis!</span></h2><p>Punya pertanyaan atau mau pesan langsung? Hubungi SweetChoco melalui WhatsApp. Kami tunggu pesananmu!</p><a class="button button-cream" href="https://wa.me/6282399364490" target="_blank" rel="noopener">Chat WhatsApp <span>↗</span></a></div>
+        <div class="contact-details">
+          <div class="contact-item"><span class="contact-icon">⌖</span><div><small>LOKASI USAHA</small><strong>Tabahawa, Kel. Salahuddin</strong><a href="https://maps.app.goo.gl/RLz1gj3jFagaao5L8?g_st=aw" target="_blank" rel="noopener">Lihat petunjuk lokasi ↗</a></div></div>
+          <div class="contact-item"><span class="contact-icon">☏</span><div><small>WHATSAPP</small><strong>0823 9936 4490</strong><a href="https://wa.me/6282399364490" target="_blank" rel="noopener">Chat sekarang ↗</a></div></div>
+          <div class="contact-item"><span class="contact-icon">◷</span><div><small>JAM OPERASIONAL</small><strong>Setiap hari, 09.00 – 00.00</strong><span class="open-status"><i></i> Jam operasional dapat berubah</span></div></div>
+        </div>
+      </div>
+      <div class="contact-bottom-decoration">SWEET MOMENTS, ONE BITE AT A TIME ✦ SWEET MOMENTS, ONE BITE AT A TIME ✦</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-main"><a class="footer-brand" href="#home"><img src="assets/brand-logo.webp" alt=""><span><strong>SweetChoco</strong><small>Pisang Coklat & Minuman Segar</small></span></a><p>Maniskan harimu dengan camilan dan minuman favorit.</p><div class="footer-links"><a href="#home">Home</a><a href="#produk">Produk</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a><button id="adminOpen" class="admin-link">Admin</button></div></div>
+    <div class="wrap footer-legal"><span>© <span id="year"></span> SweetChoco. Dibuat dengan ♥</span><span>Good food, good mood.</span></div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/6282399364490" target="_blank" rel="noopener" aria-label="Chat SweetChoco melalui WhatsApp"><span class="wa-symbol">◔</span><span>Chat kami</span></a>
+
+  <!-- Product customization modal -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="modal product-modal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+      <button class="modal-close" data-close="productModal" aria-label="Tutup">×</button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="drawer-head"><div><span class="eyebrow">PESANANMU</span><h2 id="cartTitle">Keranjang <span>belanja.</span></h2></div><button class="modal-close" id="cartClose" aria-label="Tutup keranjang">×</button></div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-empty" id="cartEmpty"><span>🛍️</span><h3>Keranjang masih kosong</h3><p>Yuk, pilih menu favoritmu dulu.</p><button class="button button-primary" id="startShopping">Lihat Menu</button></div>
+      <div class="cart-summary" id="cartSummary"><div class="summary-row"><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div><div class="summary-row summary-total"><span>Total</span><strong id="cartTotal">Rp0</strong></div><p>Ongkir (jika ada) akan dikonfirmasi admin.</p><button class="button button-primary checkout-button" id="checkoutOpen">Lanjut Pesan <span>→</span></button><div class="secure-note">🔒 Pesanan dilanjutkan secara aman melalui WhatsApp.</div></div>
+    </aside>
+  </div>
+
+  <!-- Checkout modal -->
+  <div class="modal-backdrop" id="checkoutModal" aria-hidden="true">
+    <div class="modal checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="modal-close" data-close="checkoutModal" aria-label="Tutup">×</button>
+      <span class="eyebrow">TINGGAL SELANGKAH LAGI</span><h2 id="checkoutTitle">Detail <span>pesanan.</span></h2><p class="modal-intro">Lengkapi informasi berikut agar admin SweetChoco bisa memproses pesananmu.</p>
+      <form id="checkoutForm" novalidate>
+        <div class="form-grid"><label class="form-field"><span>Nama lengkap <b>*</b></span><input type="text" id="customerName" name="name" placeholder="Nama kamu" required maxlength="70"></label><label class="form-field"><span>Nomor WhatsApp <b>*</b></span><input type="tel" id="customerPhone" name="phone" placeholder="08xxxxxxxxxx" required maxlength="18"></label></div>
+        <fieldset class="method-field"><legend>Metode pesanan <b>*</b></legend><label class="radio-card"><input type="radio" name="fulfillment" value="Diantar" checked><span>🛵</span><span><strong>Diantar</strong><small>Pesanan dikirim ke alamatmu</small></span></label><label class="radio-card"><input type="radio" name="fulfillment" value="Diambil Sendiri"><span>🏃</span><span><strong>Diambil sendiri</strong><small>Ambil pesanan di lokasi kami</small></span></label></fieldset>
+        <label class="form-field" id="addressField"><span>Alamat pengantaran <b>*</b></span><textarea id="customerAddress" name="address" rows="2" placeholder="Nama jalan, kelurahan, patokan..." maxlength="240"></textarea></label>
+        <fieldset class="method-field hidden" id="deliveryTimeField"><legend>Waktu pengantaran <b>*</b></legend><label class="radio-card"><input type="radio" name="deliveryTiming" value="now" checked><span>⚡</span><span><strong>Antar sekarang</strong><small>Secepatnya</small></span></label><label class="radio-card"><input type="radio" name="deliveryTiming" value="schedule"><span>🕒</span><span><strong>Atur waktu</strong><small>Pilih tanggal dan jam</small></span></label><label class="form-field hidden" id="deliveryDateTimeField"><span>Jadwal pengantaran <b>*</b></span><input type="datetime-local" id="deliveryDateTime"></label></fieldset>
+        <label class="form-field"><span>Catatan tambahan <small>(opsional)</small></span><textarea id="customerNote" name="note" rows="2" placeholder="Contoh: tanpa sedotan, tolong hubungi saat tiba..." maxlength="300"></textarea></label>
+        <div class="checkout-review" id="checkoutReview"></div>
+        <p class="form-error" id="checkoutError" role="alert"></p>
+        <button type="submit" class="button button-primary checkout-submit">Pesan Melalui WhatsApp <span>↗</span></button>
+        <small class="form-footnote">Dengan melanjutkan, WhatsApp akan terbuka dengan ringkasan pesanan yang sudah disiapkan.</small>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin modal -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="modal admin-modal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <button class="modal-close" data-close="adminModal" aria-label="Tutup">×</button>
+      <div id="adminContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+  <script>
+    // Register service worker relative to this GitHub Pages project path.
+    if ("serviceWorker" in navigator && location.protocol === "https:") {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js", { scope: "./" })
+          .catch((error) => console.warn("SweetChoco offline support could not be enabled:", error));
+      });
+    }
+  </script>
+</body>
+</html>
